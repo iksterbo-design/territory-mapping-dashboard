@@ -32,6 +32,7 @@ export function Stat({ label, value, sub }: { label: string; value: string; sub?
   return '<div class=\'tw-flex tw-items-center tw-justify-between tw-py-3 tw-border-b tw-border-slate-100 tw-last:border-0\'>' +
     '<p class=\'tw-text-xs tw-text-slate-500\'>' + label + '</p>' +
     '<p class=\'tw-font-semibold tw-text-slate-800 dark:tw-text-white\'>' + value + '</p>' +
+    (sub ? '<p class=\'tw-text-xs tw-text-slate-500 tw-text-right\'>' + sub + '</p>' : '') +
   '</div>';
 }
 

@@ -1,5 +1,4 @@
 import * as data from './data/mock';
-import { AppShell, Card, Badge, Stat } from './components/ui';
 const members = data.Member as any[];
 const worship = data.Worship as any[];
 const queue = data.SongQueue as any[];
@@ -63,6 +62,7 @@ export function App(): HTMLElement {
         <div class="tw-grid tw-grid-cols-1 tw-gap-3">${statsHtml}</div>
         <Card title="Worship Service Flow" desc="Family worship service timeline">
           <div class="tw-mt-3">${flowHtml}</div>
+          <div class="tw-mt-3">${worshipHtml}</div>
         </Card>
       </div>
       <div class="lg:tw-w-80">
